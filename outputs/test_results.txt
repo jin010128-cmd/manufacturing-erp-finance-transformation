@@ -1,0 +1,23 @@
+test_ar_ap_nonnegative (test_erp.TestERP.test_ar_ap_nonnegative) ... ok
+test_asof_balances (test_erp.TestERP.test_asof_balances) ... ok
+test_batch_cost (test_erp.TestERP.test_batch_cost) ... ok
+test_batch_material_qty (test_erp.TestERP.test_batch_material_qty) ... ok
+test_batch_yield (test_erp.TestERP.test_batch_yield) ... ok
+test_bridge (test_erp.TestERP.test_bridge) ... ok
+test_cash_cut_off (test_erp.TestERP.test_cash_cut_off) ... ok
+test_due_cohort (test_erp.TestERP.test_due_cohort) ... ok
+test_fg_lot_not_overshipped (test_erp.TestERP.test_fg_lot_not_overshipped) ... ok
+test_hold_not_paid (test_erp.TestERP.test_hold_not_paid) ... ok
+test_inventory_accounting (test_erp.TestERP.test_inventory_accounting) ... ok
+test_inventory_nonnegative_over_time (test_erp.TestERP.test_inventory_nonnegative_over_time) ... ok
+test_order_id_unique (test_erp.TestERP.test_order_id_unique) ... ok
+test_revenue (test_erp.TestERP.test_revenue) ... ok
+test_ship_invoice_1to1 (test_erp.TestERP.test_ship_invoice_1to1) ... ok
+test_shipment_has_order_and_lot (test_erp.TestERP.test_shipment_has_order_and_lot) ... ok
+test_shipment_not_over_order (test_erp.TestERP.test_shipment_not_over_order) ... ok
+test_three_way_hold (test_erp.TestERP.test_three_way_hold) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.029s
+
+OK

@@ -1,0 +1,7 @@
+﻿material,name,std_price,supplier
+M01,PCB组件,62,S01
+M02,MCU,49,S01
+M03,功率器件,32,S02
+M04,外壳,21,S02
+M05,连接器,9,S02
+M06,存储芯片,45,S01

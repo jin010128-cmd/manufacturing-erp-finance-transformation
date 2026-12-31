@@ -1,0 +1,2 @@
+﻿invoice_id,receipt_id,po_id,material,supplier,invoice_date,po_qty,receipt_qty,invoice_qty,po_price,invoice_price,amount,status,rule_result
+AP00056,GR00056,PO00056,M02,S01,2026-10-12,7778,7778,7793,59.77,59.77,465787.61,HOLD_QTY_MISMATCH,HOLD

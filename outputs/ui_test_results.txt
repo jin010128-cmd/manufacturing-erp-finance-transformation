@@ -1,0 +1,1 @@
+PASS: dashboard JS renders overview, month switch, trace, finance hold, assistant source/refusal in a DOM shim. Real browser not tested.
