@@ -1,0 +1,4 @@
+﻿case,labour_value_per_month,one_off_cash_release,interest_saved_per_month,run_cost_per_month,net_per_month,payback_months,net_excluding_labour,payback_excluding_labour
+保守,1440.0,0.0,0.0,3000,-1560.0,不回本,-3000.0,不回本
+基准,3840.0,471506.89,1964.61,2000,3804.61,21.0,-35.39,不回本
+乐观,6480.0,754411.02,3143.38,2000,7623.38,7.9,1143.38,52.5

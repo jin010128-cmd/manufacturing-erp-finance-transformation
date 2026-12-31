@@ -1,1 +1,2 @@
-PASS: dashboard JS renders overview, month switch, trace, finance hold, assistant source/refusal in a DOM shim. Real browser not tested.
+PASS: dashboard JS renders overview, month switch, trace, finance hold, root-cause and UAT tabs, assistant source/refusal in a DOM shim. Real browser: see tests/ui_smoke.py.
+PASS: overview values, month filter, shipment trace, AP hold, root-cause tab, UAT tab, assistant source/refusal, mobile width, no JS page errors

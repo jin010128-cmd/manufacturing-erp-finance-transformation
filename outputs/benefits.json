@@ -1,0 +1,54 @@
+{
+ "payback": [
+  {
+   "case": "保守",
+   "labour_value_per_month": 1440.0,
+   "one_off_cash_release": 0.0,
+   "interest_saved_per_month": 0.0,
+   "run_cost_per_month": 3000,
+   "net_per_month": -1560.0,
+   "payback_months": "不回本",
+   "net_excluding_labour": -3000.0,
+   "payback_excluding_labour": "不回本"
+  },
+  {
+   "case": "基准",
+   "labour_value_per_month": 3840.0,
+   "one_off_cash_release": 471506.89,
+   "interest_saved_per_month": 1964.61,
+   "run_cost_per_month": 2000,
+   "net_per_month": 3804.61,
+   "payback_months": 21.0,
+   "net_excluding_labour": -35.39,
+   "payback_excluding_labour": "不回本"
+  },
+  {
+   "case": "乐观",
+   "labour_value_per_month": 6480.0,
+   "one_off_cash_release": 754411.02,
+   "interest_saved_per_month": 3143.38,
+   "run_cost_per_month": 2000,
+   "net_per_month": 7623.38,
+   "payback_months": 7.9,
+   "net_excluding_labour": 1143.38,
+   "payback_excluding_labour": 52.5
+  }
+ ],
+ "evaluation": {
+  "go_live": "2026-11（假设）",
+  "before_oct": 517026.03,
+  "after_dec": 128965.52,
+  "no_change_dec": 1072016.05,
+  "naive_change": -388060.51,
+  "controlled_change": -943050.53
+ },
+ "held_invoice": {
+  "invoice": "AP00056",
+  "days_open": 80,
+  "days_past_due": 35,
+  "invoice_amount": 465787.61,
+  "received_value": 464891.06,
+  "disputed": 896.55,
+  "disputed_pct": 0.00193
+ }
+}

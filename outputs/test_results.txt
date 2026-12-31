@@ -16,8 +16,23 @@ test_ship_invoice_1to1 (test_erp.TestERP.test_ship_invoice_1to1) ... ok
 test_shipment_has_order_and_lot (test_erp.TestERP.test_shipment_has_order_and_lot) ... ok
 test_shipment_not_over_order (test_erp.TestERP.test_shipment_not_over_order) ... ok
 test_three_way_hold (test_erp.TestERP.test_three_way_hold) ... ok
+test_cash_release_not_counted_as_profit (test_upgrade.TestBenefits.test_cash_release_not_counted_as_profit) ... ok
+test_controlled_change_equals_difference (test_upgrade.TestBenefits.test_controlled_change_equals_difference) ... ok
+test_every_evidence_row_has_source_and_caveat (test_upgrade.TestBenefits.test_every_evidence_row_has_source_and_caveat) ... ok
+test_all_months_tie (test_upgrade.TestLedger.test_all_months_tie) ... ok
+test_tie_out_can_fail (test_upgrade.TestLedger.test_tie_out_can_fail)
+漏掉一笔分录时，核对必须报错。 ... ok
+test_purchase_rule_does_not_change_output (test_upgrade.TestReplay.test_purchase_rule_does_not_change_output) ... ok
+test_reproduces_original_every_month (test_upgrade.TestReplay.test_reproduces_original_every_month)
+重放必须和原始数据逐月一致，否则情景对比没有意义。 ... ok
+test_year_end_stock_is_all_raw_material (test_upgrade.TestReplay.test_year_end_stock_is_all_raw_material) ... ok
+test_every_seeded_defect_is_caught (test_upgrade.TestRules.test_every_seeded_defect_is_caught) ... ok
+test_never_pays_more_than_received (test_upgrade.TestRules.test_never_pays_more_than_received) ... ok
+test_no_signoff_is_claimed (test_upgrade.TestRules.test_no_signoff_is_claimed) ... ok
+test_tolerance_needs_both_limits (test_upgrade.TestRules.test_tolerance_needs_both_limits) ... ok
+test_uat_all_pass (test_upgrade.TestRules.test_uat_all_pass) ... ok
 
 ----------------------------------------------------------------------
-Ran 18 tests in 0.029s
+Ran 31 tests in 0.638s
 
 OK

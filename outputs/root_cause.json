@@ -1,0 +1,85 @@
+{
+ "scenarios": [
+  {
+   "scenario": "原始情况",
+   "oct_backlog": 982,
+   "dec_backlog": 2470,
+   "dec_otif": 0.25,
+   "dec_raw_material": 1072016.05,
+   "q4_purchases": 4684408.43
+  },
+  {
+   "scenario": "只恢复BMS良率",
+   "oct_backlog": 926,
+   "dec_backlog": 2388,
+   "dec_otif": 0.25,
+   "dec_raw_material": 1037284.15,
+   "q4_purchases": 4649593.67
+  },
+  {
+   "scenario": "只恢复10—11月产能",
+   "oct_backlog": 277,
+   "dec_backlog": 1048,
+   "dec_otif": 0.5,
+   "dec_raw_material": 558123.9,
+   "q4_purchases": 4664442.89
+  },
+  {
+   "scenario": "良率和产能都恢复",
+   "oct_backlog": 198,
+   "dec_backlog": 932,
+   "dec_otif": 0.5,
+   "dec_raw_material": 509036.79,
+   "q4_purchases": 4615221.93
+  },
+  {
+   "scenario": "只改采购规则（10月起按产能买料）",
+   "oct_backlog": 982,
+   "dec_backlog": 2470,
+   "dec_otif": 0.25,
+   "dec_raw_material": 129002.27,
+   "q4_purchases": 3740987.87
+  }
+ ],
+ "load": [
+  {
+   "month": "2026-08",
+   "new_orders": 4150,
+   "normal_good_capacity": 4512,
+   "actual_capacity": 4595,
+   "new_orders_vs_normal": 0.9197
+  },
+  {
+   "month": "2026-09",
+   "new_orders": 4688,
+   "normal_good_capacity": 4512,
+   "actual_capacity": 4595,
+   "new_orders_vs_normal": 1.0389
+  },
+  {
+   "month": "2026-10",
+   "new_orders": 4746,
+   "normal_good_capacity": 4512,
+   "actual_capacity": 3853,
+   "new_orders_vs_normal": 1.0518
+  },
+  {
+   "month": "2026-11",
+   "new_orders": 4772,
+   "normal_good_capacity": 4512,
+   "actual_capacity": 3853,
+   "new_orders_vs_normal": 1.0576
+  },
+  {
+   "month": "2026-12",
+   "new_orders": 4986,
+   "normal_good_capacity": 4512,
+   "actual_capacity": 4595,
+   "new_orders_vs_normal": 1.105
+  }
+ ],
+ "extra_capacity_needed": 0.105,
+ "excess_material_dec": 943013.78,
+ "purchase_reduction_q4": 943420.56,
+ "cash_paid_reduction_by_dec31": 661306.96
+}

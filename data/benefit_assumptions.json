@@ -1,0 +1,11 @@
+{
+  "说明": "全部是假设，不是报价、预算或实测结果",
+  "users": 10,
+  "hourly_cost": 120,
+  "capital_cost_rate": 0.05,
+  "cases": {
+    "保守": {"hours_saved_per_user": 2, "adoption": 0.6, "inventory_release_share": 0.0, "build_cost": 120000, "monthly_run_cost": 3000},
+    "基准": {"hours_saved_per_user": 4, "adoption": 0.8, "inventory_release_share": 0.5, "build_cost": 80000, "monthly_run_cost": 2000},
+    "乐观": {"hours_saved_per_user": 6, "adoption": 0.9, "inventory_release_share": 0.8, "build_cost": 60000, "monthly_run_cost": 2000}
+  }
+}

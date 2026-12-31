@@ -1,0 +1,8 @@
+evidence_id,type,fact,value,population_or_scope,used_for,source,url,caveat
+R01,真实企业流程日志,采购订单行数与事件数,"251,734 行；1,595,923 个事件",荷兰一家大型涂料跨国企业2018年采购订单（匿名）,说明真实采购流程的规模,"van Dongen (2019), BPI Challenge 2019, 4TU",https://research.tue.nl/nl/datasets/bpi-challenge-2019/,涂料行业，不是汽车电子
+R02,已发表分析结果,出现“解除付款冻结”的比例,15%—22%,两份参赛报告；分析对象和筛选范围不同,估计异常处理工作量,BPI Challenge 2019 报告第4号和第6号,https://icpmconference.org/2019/wp-content/uploads/sites/6/2019/07/BPI-Challenge-Submission-4.pdf,先票后货的订单本来就会先冻结，不等于都是错误
+R03,已发表分析结果,冻结与解除的留痕差异,"解除 57,136 次；设置冻结仅 124 次",同一日志,提出冻结必须记录原因的需求,BPI Challenge 2019 报告第6号,https://icpmconference.org/2019/wp-content/uploads/sites/6/2019/07/BPI-Challenge-Submission-6.pdf,也可能是导出日志时没有包含该事件
+R04,已发表分析结果,收货到收到发票的时间,平均19.9天；中位数9.8天,同一日志，剔除错误清账和取消收货,检查模拟数据的开票延迟假设,BPI Challenge 2019 报告第4号,https://icpmconference.org/2019/wp-content/uploads/sites/6/2019/07/BPI-Challenge-Submission-4.pdf,模拟数据固定为2—4天，明显偏快
+R05,官方产品说明,超过容差上限时，发票仍可过账但整张冻结付款,整张发票冻结,SAP S/4HANA 发票校验课程,比较两种冻结方式的账务影响,SAP Learning,https://learning.sap.com/courses/invoice-verification-in-sap-s-4hana/entering-invoices-with-variances-1,只引用通用规则，没有实际操作系统
+R06,上市公司年报,ERP切换影响生产和发货,2018年约6400万美元净销售额未能发货；增量费用5360万美元,Revlon 2018年报，美国牛津工厂,设计上线前的门槛和回退条件,"Revlon, Form 10-K FY2018",https://www.sec.gov/Archives/edgar/data/887921/000088792119000004/rev201810-k.htm,单一案例，不能当作平均损失
+R07,法规,采购全过程不得由同一机构办理；付款前审核发票；不相容权限不得授予同一用户,应用指引第7号第五、十三条；第18号第六、九条,企业内部控制应用指引,职责分离、权限和切换方案的依据,财政部等五部门《企业内部控制应用指引》,https://southern-ficc.github.io/share/企业内部控制应用指引.pdf,链接为转载文本，正式引用前应核对财政部原文
